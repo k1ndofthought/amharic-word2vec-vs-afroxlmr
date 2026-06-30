@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# trained model artifacts (regenerate by running the notebook)
+*.model
+*.model.*
+
+# OS files
+.DS_Store
+Thumbs.db
