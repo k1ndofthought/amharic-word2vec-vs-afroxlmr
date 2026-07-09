@@ -49,7 +49,7 @@ Full methodology, theoretical background (Word2Vec architectures, self-attention
 ## Running it yourself
 
 ```bash
-git clone https://github.com/<your-username>/amharic-word2vec-vs-afroxlmr.git
+git clone https://github.com/k1ndofthought/amharic-word2vec-vs-afroxlmr.git
 cd amharic-word2vec-vs-afroxlmr
 pip install -r requirements.txt
 gunzip -k data/news_amharic_sentences.txt.gz
